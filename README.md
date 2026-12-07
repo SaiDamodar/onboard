@@ -2,15 +2,15 @@
   <img src="assets/logo.svg" width="96" alt="">
 </p>
 
-<h1 align="center">Mumbai Local</h1>
+<h1 align="center">Onboard</h1>
 
 <p align="center">
-  The next train, how long you have, and where you are on the line. Nothing else.<br>
+  Mumbai local trains. The next train, how long you have, and where you are on the line. Nothing else.<br>
   <b>Preview: Thane ⇄ Nerul (Trans-Harbour).</b> The whole Mumbai suburban network is next.
 </p>
 
 <p align="center">
-  <a href="https://github.com/SaiDamodar/mumbai-local/releases/latest"><b>Download the latest APK →</b></a>
+  <a href="https://github.com/SaiDamodar/onboard/releases/latest"><b>Download the latest APK →</b></a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 
 ## Install
 
-1. Download `mumbai-local-<version>.apk` from [Releases](https://github.com/SaiDamodar/mumbai-local/releases/latest).
+1. Download `onboard-<version>.apk` from [Releases](https://github.com/SaiDamodar/onboard/releases/latest).
 2. Open it. Android will ask you to allow installs from your browser or file manager once.
 3. Optional: allow location for live position on the train.
 
