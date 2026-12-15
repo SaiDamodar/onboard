@@ -1,0 +1,14 @@
+/* Tailwind for the kit's own classes only: its theme tokens and the utilities the kit files use.
+   No preflight (the app keeps its own reset). Utilities are left unlayered on purpose: the app's
+   unlayered `* { margin: 0; padding: 0 }` and `button { background: none }` would beat any layer. */
+@import "tailwindcss/theme.css" layer(theme) theme(static);
+@import "tailwindcss/utilities.css" source(none);
+@source "./vendor/liquid-glass/controls";
+@source "./vendor/liquid-glass/glass-dialog.tsx";
+@source "./vendor/liquid-glass/glass-button.tsx";
+@source "./vendor/liquid-glass/glass-card.tsx";
+@source "./vendor/liquid-glass/glass-layer.tsx";
+@source "./vendor/liquid-glass/glass-badge.tsx";
+@source "./bridge.tsx";
+/* The app is always dark. */
+@custom-variant dark (&:is(:root *));

@@ -5,8 +5,8 @@
 <h1 align="center">Onboard</h1>
 
 <p align="center">
-  Mumbai local trains. The next train, how long you have, and where you are on the line. Nothing else.<br>
-  Every station on Western, Central, Harbour, Trans-Harbour and Uran. Offline. No ads.
+  <b>Never chase a train again.</b><br>
+  Mumbai locals and metro, door to door. Offline. No ads, no account.
 </p>
 
 <p align="center">
@@ -14,39 +14,48 @@
 </p>
 
 <p align="center">
-  <img src="assets/1-pick.png" width="200" alt="Slide toward where you're going">
-  <img src="assets/2-next-train.png" width="200" alt="Next train countdown">
-  <img src="assets/3-map.png" width="200" alt="Your train on the line">
-  <img src="assets/4-later.png" width="200" alt="Later trains">
+  <img src="assets/1-pick.png" width="200" alt="Where to?">
+  <img src="assets/2-next-train.png" width="200" alt="The next train you can catch">
+  <img src="assets/3-map.png" width="200" alt="The way to the station">
+  <img src="assets/4-plan.png" width="200" alt="Every part of the trip in minutes">
 </p>
 
 ## What it does
 
-- **Your two stations.** Pick them once in Settings (search any of 122 stations). One slider: right for one way, left for the other. No menus.
-- **Any station to any station.** Changes at Dadar, Kurla, Thane, Andheri and the rest, only when a change actually saves time.
-- **One big number.** Minutes to the next train, and when to reach the station.
-- **Seat-aware.** If the train starts at your station, it tells you to arrive 10 minutes early to get a seat.
-- **Can't make it?** It suggests the next train you can actually catch, and when to leave.
-- **Your train on the map.** Tap the ticket: the real rail line, stations with times, and how far along you are, even across a change.
-- **Knows when it's late.** With GPS on, it measures your position along the rails and shows the real arrival time. No GPS? It keeps estimating from your speed, the phone's motion sensor, and nearby cell towers.
-- **Works offline.** The timetable and the map are inside the app. No account, no ads, no tracking.
-- **Wrong time?** Every train has a one-tap report, so timings get fixed.
-- **Updates itself** from these releases.
-- **Made for AMOLED.** Pure black, quiet glass, one screen, no scrolling.
+- **Two places, that's all.** Where to, where from. It works out the best stations between them. Change anything later in Settings.
+- **One big number.** Minutes to the next train you can actually catch, and when to leave.
+- **Tap the arrival time** for every part of the trip: road, platform, wait, train, road. What you've done is ticked off from GPS.
+- **Tap the card** for the way: to the station, the train, to your door.
+- **Seat-aware.** If the train starts at your station, it gets you there 10 minutes early for a seat.
+- **Learns you.** Your own road and walking times replace the guesses after a few trips.
+- **Wakes you** before your station. On, off and how early are in Settings.
+- **Any station to any station** on the map, with changes and metro.
+- **Rapido button** (off until you switch it on) with pickup and drop filled in.
 
 ## Install
 
 1. Download `onboard-<version>.apk` from [Releases](https://github.com/SaiDamodar/onboard/releases/latest).
-2. Open it. Android will ask you to allow installs from your browser or file manager once.
-3. Optional: allow location for live position on the train.
+2. Open it. Android asks once to allow installs from your browser or file manager.
+3. Allow location and notifications for live times and the wake-up alarm.
 
-Each release lists the APK's SHA-256 next to it, so you can check the download.
+Android 8 or newer. Each release has the APK's SHA-256 next to it. The app does not update itself: come back here for new versions.
+
+## Privacy
+
+Places, trips and learned times stay on your phone. The app goes online only when you search a place (what you type goes to
+[Photon](https://photon.komoot.io), an OpenStreetMap search), or if you add your own live-delay link in Settings.
+
+## Build
+
+`android/build.sh` (Android SDK platform 34, build-tools 36, JDK 17+; no Gradle) gives `android/build/nerul.apk`.
+Try it in a browser: `python3 tools/demo/serve.py`, then http://localhost:8137
+
+`web/` is the app, `android/` a small WebView shell, `glass-src/` the glass, `build_*.py` and `tools/` make the timetable and map files.
 
 ## Credits
 
-- Timetable: Central Railway and Western Railway timetables, via [rush-hour](https://github.com/SphericalKat/rush-hour) (MIT).
-- Map: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL).
+- Timetable: Central and Western Railway, via [rush-hour](https://github.com/SphericalKat/rush-hour) (MIT). Metro: [India Metro GTFS](https://github.com/reclaimchennai/India_GTFS) (ODbL).
+- Map and roads: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL).
+- Glass: [Liquid Glass UI](https://github.com/bilalgursen/liquid-glass) (MIT), React (MIT), UI SDK (Apache-2.0). Licences in `glass-src/`.
 
-Timings come from the published timetable. Check the station board for cancellations.
-
-The app is free to use. The source code is not published.
+Times come from the published timetable. Check the station board for cancellations. Not affiliated with Indian Railways, any metro operator or Rapido.

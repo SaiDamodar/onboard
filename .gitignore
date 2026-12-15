@@ -1,0 +1,7 @@
+android/build/
+__pycache__/
+glass-src/node_modules/
+data/osm/
+*.keystore
+*.jks
+.env

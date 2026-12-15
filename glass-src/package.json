@@ -1,0 +1,17 @@
+{
+  "name": "onboard-glass",
+  "private": true,
+  "description": "Builds web/glass.js and web/glass.css from the Liquid Glass UI kit (vendored verbatim in vendor/liquid-glass). Build: tools/build_glass.sh",
+  "dependencies": {
+    "@ui-sdk/core": "0.1.0-beta.13",
+    "@ui-sdk/react": "0.1.0-beta.13",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.3",
+    "tailwindcss": "4.3.3",
+    "esbuild": "0.25.12",
+    "postcss": "8.5.6"
+  }
+}
